@@ -1,0 +1,22 @@
+name: Inspect shared signing configuration
+on:
+  pull_request:
+    paths:
+      - Calimo.xcodeproj/project.pbxproj
+      - Config/Signing.xcconfig
+
+permissions:
+  contents: read
+
+jobs:
+  signing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for team-specific overrides
+        run: |
+          if grep -nE '(DEVELOPMENT_TEAM|DevelopmentTeam|ProvisioningStyle|PROVISIONING_PROFILE_SPECIFIER)[[:space:]]*=' Calimo.xcodeproj/project.pbxproj Config/Signing.xcconfig
+          then
+            echo "Keep personal signing settings in Local.xcconfig."
+            exit 1
+          fi

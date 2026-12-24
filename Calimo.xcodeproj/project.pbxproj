@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A133468640B8993708314F31 /* LICENSE.txt */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text;
+			path = LICENSE.txt;
+			sourceTree = "<group>";
+		};
+		A133468640B8993708314F32 /* LICENSE.txt in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = A133468640B8993708314F31 /* LICENSE.txt */;
+		};
+		000000000000000000000001 /* Signing.xcconfig */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Config/Signing.xcconfig;
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				COPY_PHASE_STRIP = NO;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SWIFT_VERSION = 6.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 201;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				CALIMO_ID = com.useimo.Calimo.preview;
+				CALIMO_SCHEME = calimo-preview;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = Debug;
+		};
+		000000000000000000000003 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				COPY_PHASE_STRIP = NO;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SWIFT_VERSION = 6.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 201;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				CALIMO_ID = com.useimo.Calimo;
+				CALIMO_SCHEME = calimo;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ONLY_ACTIVE_ARCH = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+			};
+			name = Release;
+		};
+		000000000000000000000004 /* Project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000002 /* Project Debug */, 000000000000000000000003 /* Project Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000005 /* Workspace */ = {
+			isa = PBXGroup;
+			children = (A133468640B8993708314F31 /* LICENSE.txt */, 00000000000000000000000A /* App */, 00000000000000000000000B /* Core */, 00000000000000000000000C /* Widgets */, 000000000000000000000020 /* Shared */, 000000000000000000000021 /* iOS */, 000000000000000000000025 /* iOS.xcconfig */, 000000000000000000000001 /* Signing.xcconfig */, 000000000000000000000006 /* Products */, );
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (00000000000000000000000D /* Calimo.app */, 00000000000000000000000E /* CalimoWidgets.appex */, 000000000000000000000026 /* CalimoIOS.app */, 000000000000000000000027 /* CalimoIOSWidgets.appex */, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* Calimo app */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000018 /* Calimo configurations */;
+			buildPhases = (000000000000000000000013 /* Calimo Sources */, 000000000000000000000014 /* Calimo Frameworks */, 000000000000000000000015 /* Calimo Resources */, 000000000000000000000012 /* Embed extensions */, );
+			buildRules = ();
+			dependencies = (000000000000000000000010 /* Widget dependency */, );
+			fileSystemSynchronizedGroups = (00000000000000000000000A /* App */, 00000000000000000000000B /* Core */, 000000000000000000000020 /* Shared */, );
+			name = Calimo;
+			packageProductDependencies = ();
+			productName = Calimo;
+			productReference = 00000000000000000000000D /* Calimo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000008 /* Calimo widgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000001E /* CalimoWidgets configurations */;
+			buildPhases = (000000000000000000000019 /* CalimoWidgets Sources */, 00000000000000000000001A /* CalimoWidgets Frameworks */, 00000000000000000000001B /* CalimoWidgets Resources */, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (00000000000000000000000C /* Widgets */, 00000000000000000000000B /* Core */, 000000000000000000000020 /* Shared */, );
+			name = CalimoWidgets;
+			packageProductDependencies = ();
+			productName = CalimoWidgets;
+			productReference = 00000000000000000000000E /* CalimoWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		000000000000000000000009 /* Calimo */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; };
+			buildConfigurationList = 000000000000000000000004 /* Project configurations */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, vi, Base,);
+			mainGroup = 000000000000000000000005 /* Workspace */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 000000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000007 /* Calimo app */, 000000000000000000000008 /* Calimo widgets */, 000000000000000000000028 /* CalimoIOS */, 000000000000000000000029 /* CalimoIOSWidgets */, );
+		};
+		00000000000000000000000A /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000C /* Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000D /* Calimo.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Calimo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000E /* CalimoWidgets.appex */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			includeInIndex = 0;
+			path = CalimoWidgets.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000F /* Widget proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000009 /* Calimo */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000008;
+			remoteInfo = CalimoWidgets;
+		};
+		000000000000000000000010 /* Widget dependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000008 /* Calimo widgets */;
+			targetProxy = 00000000000000000000000F /* Widget proxy */;
+		};
+		000000000000000000000011 /* Embedded widget */ = {
+			isa = PBXBuildFile;
+			fileRef = 00000000000000000000000E /* CalimoWidgets.appex */;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy,);};
+		};
+		000000000000000000000012 /* Embed extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (000000000000000000000011 /* Embedded widget */, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000013 /* Calimo Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000014 /* Calimo Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000015 /* Calimo Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A133468640B8993708314F32 /* LICENSE.txt in Resources */, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000016 /* Calimo Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = Calimo;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID)";
+				INFOPLIST_FILE = Config/App.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Debug;
+		};
+		000000000000000000000017 /* Calimo Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				PRODUCT_NAME = Calimo;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID)";
+				INFOPLIST_FILE = Config/App.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Release;
+		};
+		000000000000000000000018 /* Calimo configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000016 /* Calimo Debug */, 000000000000000000000017 /* Calimo Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000019 /* CalimoWidgets Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001A /* CalimoWidgets Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001B /* CalimoWidgets Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001C /* CalimoWidgets Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = CalimoWidgets;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).widgets";
+				INFOPLIST_FILE = Config/Widget.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		00000000000000000000001D /* CalimoWidgets Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000001 /* Signing.xcconfig */;
+			buildSettings = {
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				PRODUCT_NAME = CalimoWidgets;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).widgets";
+				INFOPLIST_FILE = Config/Widget.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000001E /* CalimoWidgets configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000001C /* CalimoWidgets Debug */, 00000000000000000000001D /* CalimoWidgets Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000020 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000021 /* iOS */ = {
+			isa = PBXGroup;
+			children = (000000000000000000000022 /* App */, 000000000000000000000023 /* Shared */, 000000000000000000000024 /* Widget */, );
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		000000000000000000000022 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000023 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000024 /* Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		000000000000000000000025 /* iOS.xcconfig */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Config/iOS.xcconfig;
+			sourceTree = "<group>";
+		};
+		000000000000000000000026 /* CalimoIOS.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = CalimoIOS.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000027 /* CalimoIOSWidgets.appex */ = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = CalimoIOSWidgets.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000028 /* CalimoIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000038 /* CalimoIOS configurations */;
+			buildPhases = (000000000000000000000030 /* CalimoIOS Sources */, 000000000000000000000031 /* CalimoIOS Frameworks */, 000000000000000000000032 /* CalimoIOS Resources */, 00000000000000000000002D /* Embed extensions */, );
+			buildRules = ();
+			dependencies = (00000000000000000000002B /* Widget dependency */, );
+			fileSystemSynchronizedGroups = (000000000000000000000022 /* App */, 000000000000000000000023 /* Shared */, 000000000000000000000020 /* Shared */, 00000000000000000000000B /* Core */, );
+			name = CalimoIOS;
+			productName = CalimoIOS;
+			productReference = 000000000000000000000026 /* CalimoIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000029 /* CalimoIOSWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000003B /* CalimoIOSWidgets configurations */;
+			buildPhases = (000000000000000000000033 /* CalimoIOSWidgets Sources */, 000000000000000000000034 /* CalimoIOSWidgets Frameworks */, 000000000000000000000035 /* CalimoIOSWidgets Resources */, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (000000000000000000000024 /* Widget */, 000000000000000000000023 /* Shared */, 000000000000000000000020 /* Shared */, 00000000000000000000000B /* Core */, );
+			name = CalimoIOSWidgets;
+			productName = CalimoIOSWidgets;
+			productReference = 000000000000000000000027 /* CalimoIOSWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		00000000000000000000002A /* Widget proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000009 /* Calimo */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000029;
+			remoteInfo = CalimoIOSWidgets;
+		};
+		00000000000000000000002B /* Widget dependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000029 /* CalimoIOSWidgets */;
+			targetProxy = 00000000000000000000002A /* Widget proxy */;
+		};
+		00000000000000000000002C /* Embedded widget */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000027 /* CalimoIOSWidgets.appex */;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy,);};
+		};
+		00000000000000000000002D /* Embed extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (00000000000000000000002C /* Embedded widget */, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000002E /* LICENSE.txt in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = A133468640B8993708314F31 /* LICENSE.txt */;
+		};
+		000000000000000000000030 /* CalimoIOS Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000031 /* CalimoIOS Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000032 /* CalimoIOS Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (00000000000000000000002E /* LICENSE.txt in Resources */, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000036 /* CalimoIOS Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000025 /* iOS.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = CalimoIOS;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).ios";
+				INFOPLIST_FILE = Config/iOSApp.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Debug;
+		};
+		000000000000000000000037 /* CalimoIOS Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000025 /* iOS.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = CalimoIOS;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).ios";
+				INFOPLIST_FILE = Config/iOSApp.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Release;
+		};
+		000000000000000000000038 /* CalimoIOS configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000036 /* CalimoIOS Debug */, 000000000000000000000037 /* CalimoIOS Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000033 /* CalimoIOSWidgets Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000034 /* CalimoIOSWidgets Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000035 /* CalimoIOSWidgets Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000039 /* CalimoIOSWidgets Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000025 /* iOS.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = CalimoIOSWidgets;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).ios.widgets";
+				INFOPLIST_FILE = Config/iOSWidget.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		00000000000000000000003A /* CalimoIOSWidgets Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000025 /* iOS.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = CalimoIOSWidgets;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CALIMO_ID).ios.widgets";
+				INFOPLIST_FILE = Config/iOSWidget.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000003B /* CalimoIOSWidgets configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000039 /* CalimoIOSWidgets Debug */, 00000000000000000000003A /* CalimoIOSWidgets Release */, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 000000000000000000000009 /* Calimo */;
+}

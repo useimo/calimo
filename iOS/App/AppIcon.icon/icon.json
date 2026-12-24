@@ -1,0 +1,16 @@
+{
+  "fill": { "automatic-gradient": "extended-srgb:0.73,0.86,1.00,1.00" },
+  "groups": [
+    {
+      "layers": [{ "image-name": "Today.svg", "name": "Today" }],
+      "shadow": { "kind": "neutral", "opacity": 0.5 },
+      "translucency": { "enabled": false, "value": 0.5 }
+    },
+    {
+      "layers": [{ "image-name": "Calendar.svg", "name": "Calendar" }],
+      "shadow": { "kind": "neutral", "opacity": 0.35 },
+      "translucency": { "enabled": false, "value": 0.5 }
+    }
+  ],
+  "supported-platforms": { "squares": ["iOS"] }
+}

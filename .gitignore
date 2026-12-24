@@ -1,0 +1,17 @@
+# Xcode, SwiftPM and Finder
+xcuserdata/
+/build/
+/DerivedData/
+*.xcarchive
+*.dSYM
+.DS_Store
+.build/
+.swiftpm/
+
+# Local signing settings, keys and provisioning profiles
+Local.xcconfig
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.provisionprofile
